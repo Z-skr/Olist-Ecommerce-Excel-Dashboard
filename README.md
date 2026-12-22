@@ -10,7 +10,6 @@ Acting as a Data Analyst, the objective was to audit, clean, model, and visualiz
 ## 🎯 Interactive Dashboard Demo
 The dashboard features dynamic KPI cards and cross-connected slicers (**Year** and **Customer State**) allowing users to filter all charts simultaneously.
 
-https://github.com/Z-skr/Olist-Ecommerce-Excel-Dashboard/blob/main/demo.gif
 ![Page 1 - Sales Performance](demo.gif)
 ---
 
