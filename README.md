@@ -73,5 +73,5 @@ Instead of loading heavy raw tables into worksheets, all data was loaded directl
 ---
 
 ## 📂 How to Explore the Project
-1. Download the full Excel workbook (`Olist_Ecommerce_Dashboard.xlsx`, 70.1 MB) via Google Drive: **[Download from Google Drive](https://google.com)**
+1. Download the full Excel workbook (`Olist_Ecommerce_Dashboard.xlsx`, 70.1 MB) via Google Drive: **[Download from Google Drive](https://drive.google.com/drive/folders/1iCiiQdgvRWubOlPYISSTXyksu-sxaXFE?usp=sharing)**
 2. Open the file locally in **Microsoft Excel (Windows)** to interact with the **Year** and **State** slicers across both dashboard pages.
